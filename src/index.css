@@ -1,0 +1,12 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html, body { background:#121212; color:#fff; overflow-x:hidden; font-family:Inter,'Noto Sans Malayalam',sans-serif; -webkit-tap-highlight-color:transparent; }
+::-webkit-scrollbar{width:8px;height:0} ::-webkit-scrollbar-thumb{background:#3a3a3a;border-radius:8px}
+.no-bar{scrollbar-width:none} .no-bar::-webkit-scrollbar{display:none}
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;width:100%;height:16px;cursor:pointer;--v:0%}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(to right,#fff var(--v),#4d4d4d var(--v))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:0;height:12px;margin-top:-4px;border-radius:50%;background:#fff}
+input[type=range]:hover::-webkit-slider-runnable-track{background:linear-gradient(to right,#1ED760 var(--v),#4d4d4d var(--v))}
+input[type=range]:hover::-webkit-slider-thumb,input[type=range]:active::-webkit-slider-thumb{width:12px}
+input[type=range]::-moz-range-track{height:4px;border-radius:4px;background:#4d4d4d}
+input[type=range]::-moz-range-progress{height:4px;border-radius:4px;background:#fff}
+input[type=range]::-moz-range-thumb{width:0;height:0;border:0}

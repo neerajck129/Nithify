@@ -1,0 +1,3 @@
+{ "rewrites": [
+  { "source": "/saavn/:path*", "destination": "https://saavn.sumit.co/:path*" },
+  { "source": "/(.*)", "destination": "/index.html" } ] }
