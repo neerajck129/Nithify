@@ -26,6 +26,7 @@ export function PlayerProvider({ children }) {
   const nextRef = useRef(), a = audioRef.current
 
   const load = (song, play) => {
+    
     setError(null); setLoading(true); setTime(0); setDuration(0); setCurrent(song)
     s.current.current = song
     setRecent((r) => [song, ...r.filter((x) => x.id !== song.id)].slice(0, 12))
