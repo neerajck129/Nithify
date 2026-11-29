@@ -30,8 +30,9 @@ export default function Home() {
     <div>
       <motion.section initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="rounded-xl p-6 md:p-10 bg-gradient-to-br from-[#14532d] via-[#0f3a24] to-panel">
         <p className="text-xs font-bold tracking-[0.2em] text-accent">EXCLUSIVELY FOR YOU</p>
-        <h1 className="mt-3 text-3xl md:text-5xl font-extrabold tracking-tight max-w-2xl leading-tight">Some people sing. Some build an entire music platform.</h1>
-        <p className="mt-3 text-neutral-300 md:text-lg">One listener. Unlimited effort.</p>
+        <h1 className="mt-3 text-3xl md:text-5xl font-extrabold tracking-tight max-w-2xl leading-tight">Every voice deserves
+  to be heard.</h1>
+        <p className="mt-3 text-neutral-300 md:text-lg">Discover music. Discover talent. Discover more.</p>
       </motion.section>
       <Section title="Made for You"><Async state={made} skeleton={<CardSkeleton />} empty="No playlists available right now.">{row}</Async></Section>
       {originals.length > 0 && <Section title="Nithify Originals">{row(originals.map((s) => ({ id: s.id, kind: 'originals', href: `/originals/${s.id}`, title: s.name, cover: s.cover, tracks: s.songs, description: `${s.songs.length} ${s.songs.length === 1 ? 'song' : 'songs'}` })))}</Section>}

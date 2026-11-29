@@ -7,5 +7,5 @@ export function WhatsAppIcon({ size = 20 }) {
     </svg>)
 }
 export default function ContactLink({ className = '' }) {
-  return <a href={WA_URL} target="_blank" rel="noopener noreferrer" className={className}><WhatsAppIcon /> Contact Me</a>
+  return <a href={WA_URL} target="_blank" rel="noopener noreferrer" className={className}><WhatsAppIcon /> Contact Us</a>
 }
