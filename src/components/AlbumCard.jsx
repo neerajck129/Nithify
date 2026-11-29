@@ -7,10 +7,10 @@ export default function AlbumCard({ playlist }) {
   const { playTrack } = usePlayer()
   const playAll = async (e) => {
     e.preventDefault()
-    try { const c = await getCollection(playlist.kind, playlist.id); if (c.tracks.length) playTrack(c.tracks[0], c.tracks) } catch {}
+    try { const c = playlist.tracks ? { tracks: playlist.tracks } : await getCollection(playlist.kind, playlist.id); if (c.tracks.length) playTrack(c.tracks[0], c.tracks) } catch {}
   }
   return (
-    <Link to={`/${playlist.kind}/${playlist.id}`} className="group shrink-0 w-36 md:w-44 p-3 rounded-lg bg-panel hover:bg-raised transition-colors">
+    <Link to={playlist.href || `/${playlist.kind}/${playlist.id}`} className="group shrink-0 w-36 md:w-44 p-3 rounded-lg bg-panel hover:bg-raised transition-colors">
       <div className="relative">
         <Cover src={playlist.cover} className="w-full aspect-square object-cover shadow-lg rounded-md" />
         <button aria-label={`Play ${playlist.title}`} onClick={playAll}

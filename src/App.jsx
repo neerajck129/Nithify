@@ -26,6 +26,7 @@ export default function App() {
                 <Route path="/search" element={<Search />} />
                 <Route path="/library" element={<Library />} />
                 <Route path="/playlist/:id" element={<Playlist />} />
+                <Route path="/originals/:singerId" element={<Playlist kind="originals" />} />
                 <Route path="/album/:id" element={<Playlist kind="album" />} />
               </Routes>
             </motion.div>

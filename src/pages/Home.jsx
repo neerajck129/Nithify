@@ -7,6 +7,7 @@ import { TrackSkeleton, CardSkeleton, Async } from '../components/Skeleton'
 import { usePlayer } from '../context/PlayerContext'
 import useAsync from '../hooks/useAsync'
 import { searchSongs, getCollections } from '../services/musicApi'
+import { originals } from '../data/originals'
 
 function RecentTile({ song, list }) {
   const { playTrack, current } = usePlayer()
@@ -33,6 +34,7 @@ export default function Home() {
         <p className="mt-3 text-neutral-300 md:text-lg">One listener. Unlimited effort.</p>
       </motion.section>
       <Section title="Made for You"><Async state={made} skeleton={<CardSkeleton />} empty="No playlists available right now.">{row}</Async></Section>
+      {originals.length > 0 && <Section title="Nithify Originals">{row(originals.map((s) => ({ id: s.id, kind: 'originals', href: `/originals/${s.id}`, title: s.name, cover: s.cover, tracks: s.songs, description: `${s.songs.length} ${s.songs.length === 1 ? 'song' : 'songs'}` })))}</Section>}
       <Songs title="Malayalam Hits" query="malayalam hits" />
       <Songs title="Romantic Melodies" query="malayalam romantic songs" />
       <Songs title="Popular Songs" query="popular malayalam songs" />
