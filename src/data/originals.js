@@ -21,8 +21,8 @@ const SINGERS = [
     id: 'sreehari-1', name: 'Sreehari KR', cover: 'Cover.png',
     bio: 'A voice, a melody, and a little magic in every song.',
     songs: [
-      { id: 'song1', title: 'Kanneer Poovinte...', audio: 'kanneer-poovinte.ogg' },
-      { id: 'song2', title: 'Nee Poovidum Kasthoori', audio: 'nee-poovidum.ogg' },
+      { id: 'song1', title: 'Kanneer Poovinte...', audio: 'kanneer-poovinte.mp3' },
+      { id: 'song2', title: 'Nee Poovidum Kasthoori', audio: 'nee-poovidum.mp3' },
     ],
   },
   // {
